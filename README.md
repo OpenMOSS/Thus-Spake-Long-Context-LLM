@@ -342,6 +342,7 @@
 * **[Longllmlingua: Accelerating and enhancing llms in long context scenarios via prompt compression.](https://arxiv.org/abs/2310.06839)** Huiqiang Jiang, Qianhui Wu, Xufang Luo, Dongsheng Li, Chin-Yew Lin, Yuqing Yang, Lili Qiu. arXiv preprint arXiv:2310.06839, 2023
 * **[Extending context window of large language models via semantic compression.](https://arxiv.org/abs/2312.09571)** Weizhi Fei, Xueyan Niu, Pingyi Zhou, Lu Hou, Bo Bai, Lei Deng, Wei Han. arXiv preprint arXiv:2312.09571, 2023
 * **[In-context autoencoder for context compression in a large language model.](https://arxiv.org/abs/2307.06945)** Tao Ge, Jing Hu, Lei Wang, Xun Wang, Si-Qing Chen, Furu Wei. arXiv preprint arXiv:2307.06945, 2023
+* **[Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals.](https://arxiv.org/abs/2502.01025)** Roy Xie, Junlin Wang, Paul Rosu, Chunyuan Deng, Bolun Sun, Zihao Lin, Bhuwan Dhingra. Advances in Neural Information Processing Systems (NeurIPS), 2025
 
 #### Architecture Innovation
 
